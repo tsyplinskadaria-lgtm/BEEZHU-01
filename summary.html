@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="uk">
+
+<head>
+	<meta charset="UTF-8">
+	<meta name="format-detection" content="telephone=no">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<link rel="preconnect" href="https://fonts.googleapis.com">
+	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+	<link href="https://fonts.googleapis.com/css2?family=Golos+Text:wght@400;500;600;700&
+family=Inter:wght@400;500;600;700&
+display=swap&_v=20260112114901" rel="stylesheet">
+	<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css?_v=20260112114901">
+	<link rel="stylesheet" href="./css/style.min.css?_v=20260112114901">
+	<title>Order Summary | Beeжy</title>
+</head>
+
+<body class="order-page">
+	<div class="wrapper">
+		<header class="header">
+			<div class="container2">
+				<div class="header__blocks">
+					<div class="header__left">
+						<a href="./index.html" class="logo" aria-label="Logo">
+							<img src="img/svg/Logo.svg" draggable="false" alt="Logo">
+						</a>
+
+						<div class="mode-switch hide-modile">
+							<a href="./index.html" class="mode-switch__btn active">Для дому</a>
+							<a href="./bussines.html" class="mode-switch__btn">Для бізнесу</a>
+						</div>
+					</div>
+
+					<div class="header__info mobile-menu">
+						<button class="mobile-menu__close" aria-label="Закрити меню">
+							<span></span>
+							<span></span>
+						</button>
+
+						<nav class="menu">
+							<ul class="menu__list">
+								<li>
+									<a href="#about" aria-label="Про нас">Про нас</a>
+								</li>
+
+								<li>
+									<a href="#services" aria-label="Послуги">Послуги</a>
+								</li>
+
+								<li>
+									<a href="./pricing-page.html" aria-label="Ціни">Ціни</a>
+								</li>
+
+								<li>
+									<a href="#reviews" aria-label="Відгуки">Відгуки</a>
+								</li>
+							</ul>
+						</nav>
+
+						<button class="order-btn" aria-label="Замовити">Замовити</button>
+
+						<div class="mode-switch show-modile">
+							<a href="./index.html" class="mode-switch__btn active">Для дому</a>
+							<a href="./bussines.html" class="mode-switch__btn">Для бізнесу</a>
+						</div>
+
+						<div class="languages">
+							<button class="languages__current">
+								<img src="img/main/ua.webp" draggable="false" alt="lanuguage">
+
+								<span>Українська</span>
+							</button>
+
+
+							<ul class="languages__list">
+								<li class="languages__item">
+									<a href="#">
+										<img src="img/main/pl.webp" alt="Polska">
+										<span>Polska</span>
+									</a>
+								</li>
+							</ul>
+						</div>
+					</div>
+
+
+					<button class="burger" aria-label="Відкрити меню">
+						<span></span>
+						<span></span>
+						<span></span>
+					</button>
+				</div>
+			</div>
+		</header>
+
+		<div class="wrapper-container">
+			<section class="order-summary">
+				<div class="order-summary__container">
+					<div class="order-summary__block">
+						<h3 class="order-summary__title">Попередній розрахунок</h3>
+
+						<div class="order-summary__section">
+							<span class="order-summary__label">ВАШЕ ЗАМОВЛЕННЯ:</span>
+
+							<div class="order-summary__row">
+								<p>Генеральне прибирання (45 м²)</p>
+								<span data-base-price>1200 грн.</span>
+							</div>
+						</div>
+
+						<div class="order-summary__section order-summary__section2">
+							<span class="order-summary__label">ДОДАТКОВО:</span>
+							<!-- JS підставляє -->
+
+							<ul class="order-summary__list" data-extra-list>
+								<li class="order-summary__row">
+									<p>Миття посуду </p>
+									<span>150 грн.</span>
+								</li>
+
+								<li class="order-summary__row">
+									<p>Чайник</p>
+									<span>150 грн.</span>
+								</li>
+
+								<li class="order-summary__row">
+									<p>Шафки (10 шт.)</p>
+									<span>1000 грн.</span>
+								</li>
+							</ul>
+						</div>
+
+						<div class="order-summary__total">
+							<span class="order-summary__label">ВСЬОГО:</span>
+							<span data-total-price class="price">1650 грн.</span>
+						</div>
+
+						<div class="order-summary__btns">
+							<button class="order-summary__btn order-summary__btn--primary">
+								<span>Замовити прибирання</span>
+								<img src="img/main/arrow-line.webp" alt="">
+							</button>
+
+							<button class="order-summary__btn order-summary__btn--outline">
+								<span>Редагувати замовлення</span>
+							</button>
+						</div>
+					</div>
+				</div>
+			</section>
+
+		</div>
+
+		<footer class="footer">
+			<div class="footer__container">
+				<div class="footer__blocks">
+					<div class="footer-details">
+						<div class="footer-details__blocks">
+							<div class="footer-details__left">
+								<a href="#!" class="logo" aria-label="Logo">
+									<img src="img/svg/white-logo.svg" draggable="false" alt="Logo">
+								</a>
+
+								<nav class="footer-menu">
+									<ul class="footer-menu__list">
+										<li><a href="#!" aria-label="Головна">Головна</a></li>
+										<li><a href="#!" aria-label="Про нас">Про нас</a></li>
+										<li><a href="#!" aria-label="Послуги">Послуги</a></li>
+										<li><a href="#!" aria-label="Ціни">Ціни</a></li>
+										<li><a href="#!" aria-label="Відгуки">Відгуки</a></li>
+										<li><a href="#!" aria-label="Наша команда">Наша команда</a></li>
+										<li><a href="#!" aria-label="Популярні питання">Популярні питання</a></li>
+									</ul>
+								</nav>
+							</div>
+
+							<div class="footer-details__right">
+								<div class="schedule">
+									<h3>Графік роботи:</h3>
+
+									<div class="schedule__list">
+										<div class="schedule__item">
+											<img src="img/svg/calendar.svg" draggable="false" alt="">
+											<p>понеділок-субота</p>
+										</div>
+
+										<div class="schedule__item">
+											<img src="img/svg/clock.svg" draggable="false" alt="">
+											<p>09:00-20:00</p>
+										</div>
+
+										<span>неділя - вихідний</span>
+									</div>
+								</div>
+
+								<div class="footer-details__info">
+									<div class="social">
+										<a href="#!" aria-label="instagram">
+
+											<img src="img/main/instagram.webp" draggable="false" alt="">
+										</a>
+
+										<a href="#!" aria-label="telegram">
+
+											<img src="img/main/telegram.webp" draggable="false" alt="">
+
+										</a>
+
+										<a href="#!" aria-label="facebook">
+
+											<img src="img/main/facebook.webp" draggable="false" alt="">
+										</a>
+									</div>
+
+									<div class="social-link">
+										<a href="malto:beezhu@ukr.net" aria-label="beezhu@ukr.net">beezhu@ukr.net</a>
+										<a href="tel:+380673080 808" aria-label="+38 (067) 3080 808">+38 (067) 3080
+											808</a>
+										<p>вул. Гніздовського 2, Львів</p>
+									</div>
+								</div>
+							</div>
+						</div>
+					</div>
+
+					<div class="footer-below">
+						<div class="footer-below__left">
+							<a href="#!" aria-label="Публічна Оферта">Публічна Оферта</a>
+							<a href="#!" aria-label="Політика конфіденційності">Політика конфіденційності</a>
+							<a href="#!" aria-label="Правила та умови користування">Правила та умови користування</a>
+						</div>
+
+						<div class="footer-below__cards">
+							<a href="#!" class="footer-below__card">
+								<img src="img/svg/ApplePay.svg" draggable="false" alt="">
+							</a>
+
+							<a href="#!" class="footer-below__card">
+								<img src="img/svg/Mastercard.svg" draggable="false" alt="">
+							</a>
+
+							<a href="#!" class="footer-below__card">
+								<img src="img/svg/visa-logo.svg" draggable="false" alt="">
+							</a>
+						</div>
+					</div>
+				</div>
+			</div>
+		</footer>
+	</div>
+
+	<script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js?_v=20260112114901"></script>
+	<script src="https://unpkg.com/imagesloaded@5/imagesloaded.pkgd.min.js?_v=20260112114901"></script>
+	<script src="https://unpkg.com/masonry-layout@4/dist/masonry.pkgd.min.js?_v=20260112114901"></script>
+	<script src="js/app.min.js?_v=20260112114901"></script>
+</body>
+
+</html>

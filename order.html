@@ -1,0 +1,574 @@
+<!DOCTYPE html>
+<html lang="uk">
+
+<head>
+	<meta charset="UTF-8">
+	<meta name="format-detection" content="telephone=no">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<link rel="preconnect" href="https://fonts.googleapis.com">
+	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+	<link href="https://fonts.googleapis.com/css2?family=Golos+Text:wght@400;500;600;700&
+family=Inter:wght@400;500;600;700&
+display=swap&_v=20260112114901" rel="stylesheet">
+	<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css?_v=20260112114901">
+	<link rel="stylesheet" href="./css/style.min.css?_v=20260112114901">
+	<title>Order | Beeжy</title>
+</head>
+
+<body class="order-page">
+	<div class="wrapper">
+		<header class="header">
+			<div class="container2">
+				<div class="header__blocks">
+					<div class="header__left">
+						<a href="./index.html" class="logo" aria-label="Logo">
+							<img src="img/svg/Logo.svg" draggable="false" alt="Logo">
+						</a>
+
+						<div class="mode-switch hide-modile">
+							<a href="./index.html" class="mode-switch__btn active">Для дому</a>
+							<a href="./bussines.html" class="mode-switch__btn">Для бізнесу</a>
+						</div>
+					</div>
+
+					<div class="header__info mobile-menu">
+						<button class="mobile-menu__close" aria-label="Закрити меню">
+							<span></span>
+							<span></span>
+						</button>
+
+						<nav class="menu">
+							<ul class="menu__list">
+								<li>
+									<a href="#about" aria-label="Про нас">Про нас</a>
+								</li>
+
+								<li>
+									<a href="#services" aria-label="Послуги">Послуги</a>
+								</li>
+
+								<li>
+									<a href="./pricing-page.html" aria-label="Ціни">Ціни</a>
+								</li>
+
+								<li>
+									<a href="#reviews" aria-label="Відгуки">Відгуки</a>
+								</li>
+							</ul>
+						</nav>
+
+						<button class="order-btn" aria-label="Замовити">Замовити</button>
+
+						<div class="mode-switch show-modile">
+							<a href="./index.html" class="mode-switch__btn active">Для дому</a>
+							<a href="./bussines.html" class="mode-switch__btn">Для бізнесу</a>
+						</div>
+
+						<div class="languages">
+							<button class="languages__current">
+								<img src="img/main/ua.webp" draggable="false" alt="lanuguage">
+
+								<span>Українська</span>
+							</button>
+
+
+							<ul class="languages__list">
+								<li class="languages__item">
+									<a href="#">
+										<img src="img/main/pl.webp" alt="Polska">
+										<span>Polska</span>
+									</a>
+								</li>
+							</ul>
+						</div>
+					</div>
+
+
+					<button class="burger" aria-label="Відкрити меню">
+						<span></span>
+						<span></span>
+						<span></span>
+					</button>
+				</div>
+			</div>
+		</header>
+
+		<div class="wrapper-container">
+			<div class="your-order">
+				<div class="your-order__container">
+					<div class="your-order__blocks">
+
+						<h1>Ваше замовлення</h1>
+
+						<div class="select-fields">
+							<div class="select-fields__blocks">
+								<div class="select-fields__wrap">
+									<div class="select-field">
+										<div class="select-field__control">
+											<input type="text" class="select-field__input" placeholder="City" autocomplete="off">
+
+											<div class="arrow-block">
+												<img src="img/svg/arrow.svg" class="arrow" alt="">
+											</div>
+										</div>
+
+										<ul class="select-field__list">
+											<li>Lviv</li>
+											<li>Kyiv</li>
+											<li>Odesa</li>
+											<li>Kharkiv</li>
+											<li>Dnipro</li>
+											<li>Vinnytsia</li>
+										</ul>
+									</div>
+
+									<div class="select-field">
+										<div class="select-field__control">
+											<input type="text" class="select-field__input" placeholder="Studio" autocomplete="off">
+
+											<div class="arrow-block">
+												<img src="img/svg/arrow.svg" class="arrow" alt="">
+											</div>
+										</div>
+
+										<ul class="select-field__list">
+											<li>Studio</li>
+											<li>Studio</li>
+											<li>Studio</li>
+											<li>Studio</li>
+											<li>Studio</li>
+											<li>Studio</li>
+										</ul>
+									</div>
+
+									<div class="select-field">
+										<div class="select-field__control">
+											<input type="text" class="select-field__input" placeholder="1 bathroom" autocomplete="off">
+
+											<div class="arrow-block">
+												<img src="img/svg/arrow.svg" class="arrow" alt="">
+											</div>
+										</div>
+
+										<ul class="select-field__list">
+											<li>1 bathroom</li>
+											<li>1 bathroom</li>
+											<li>1 bathroom</li>
+											<li>1 bathroom</li>
+											<li>1 bathroom</li>
+											<li>1 bathroom</li>
+										</ul>
+									</div>
+
+									<div class="select-field">
+										<div class="select-field__control">
+											<input type="text" class="select-field__input" placeholder="Standard" autocomplete="off">
+
+											<div class="arrow-block">
+												<img src="img/svg/arrow.svg" class="arrow" alt="">
+											</div>
+										</div>
+
+										<ul class="select-field__list">
+											<li>Standard</li>
+											<li>Standard</li>
+											<li>Standard</li>
+											<li>Standard</li>
+											<li>Standard</li>
+											<li>Standard</li>
+										</ul>
+									</div>
+								</div>
+
+							</div>
+						</div>
+
+						<div class="your-order__details">
+							<div class="comprehensive-cleaning__meta">
+								<p class="comprehensive-cleaning-item">
+									<img src="img/svg/user.svg" draggable="false" alt="">
+									1 клінер
+								</p>
+
+								<span class="circle-design">.</span>
+
+								<p class="comprehensive-cleaning-item">
+									<img src="img/svg/clock-grey.svg" draggable="false" alt="">
+
+									~ 6 год.
+								</p>
+							</div>
+
+							<div class="speed-process">
+								<!-- <div class="mode-switch">
+                                    <a href="#!" class="mode-switch__btn pricing__tab"
+                                        data-tab="speed-more">пришвидшити за 1690 грн.</a>
+                                    <a href="#!" class="mode-switch__btn pricing__tab speed-process--active" data-tab="plus-one">Додати +1
+                                        клінера</a>
+                                </div> -->
+
+								<div class="mode-switch">
+									<p class="mode-switch__btn pricing__tab">пришвидшити
+										за 1690 грн.</p>
+									<a href="#!" class="mode-switch__btn pricing__tab speed-process--active">Додати +1
+										клінера</a>
+								</div>
+							</div>
+						</div>
+
+						<div class="your-order__added">
+							<p>Додано:</p>
+
+							<div class="your-order__added-item">
+								<span>Миття посуду <span class="price">(150 грн.)</span></span>
+								<img src="img/main/close-dark.webp" class="delete" draggable="false" alt="">
+							</div>
+
+							<div class="your-order__added-item">
+								<span>Чайник <span class="price">(150 грн.)</span></span>
+								<img src="img/main/close-dark.webp" class="delete" draggable="false" alt="">
+							</div>
+
+							<div class="your-order__added-item">
+								<span>Прибирання шафок 10 шт. <span class="price">(1000 грн.)</span></span>
+								<img src="img/main/close-dark.webp" class="delete" draggable="false" alt="">
+							</div>
+						</div>
+
+					</div>
+				</div>
+			</div>
+
+			<div class="order-additionally">
+				<div class="order-additionally__container">
+					<div class="order-additionally__blocks">
+						<h2>Замовте додатково</h2>
+
+						<div class="popular-questions-services__list">
+							<div class="popular-questions-services__item">
+								<div class="popular-questions-services__img">
+									<img src="img/svg/other-services-01.svg" draggable="false" alt="">
+								</div>
+
+								<div class="popular-questions-services__info">
+									<div class="popular-questions-services__left">
+										<h5>Прибирання шафок</h5>
+										<span>від 100 грн./шт</span>
+									</div>
+
+									<a href="#!" class="add-more">Додати</a>
+								</div>
+							</div>
+
+							<div class="popular-questions-services__item">
+								<div class="popular-questions-services__img">
+									<img src="img/svg/other-services-01.svg" draggable="false" alt="">
+								</div>
+
+								<div class="popular-questions-services__info">
+									<div class="popular-questions-services__left">
+										<h5>Прибирання шафок</h5>
+										<span>від 100 грн./шт</span>
+									</div>
+
+									<a href="#!" class="add-more">Додати</a>
+								</div>
+							</div>
+
+							<div class="popular-questions-services__item">
+								<div class="popular-questions-services__img">
+									<img src="img/svg/other-services-01.svg" draggable="false" alt="">
+								</div>
+
+								<div class="popular-questions-services__info">
+									<div class="popular-questions-services__left">
+										<h5>Прибирання шафок</h5>
+										<span>від 100 грн./шт</span>
+									</div>
+
+									<a href="#!" class="add-more">Додати</a>
+								</div>
+							</div>
+
+							<div class="popular-questions-services__item">
+								<div class="popular-questions-services__img">
+									<img src="img/svg/other-services-01.svg" draggable="false" alt="">
+								</div>
+
+								<div class="popular-questions-services__info">
+									<div class="popular-questions-services__left">
+										<h5>Прибирання шафок</h5>
+										<span>від 100 грн./шт</span>
+									</div>
+
+									<a href="#!" class="add-more">Додати</a>
+								</div>
+							</div>
+
+							<div class="popular-questions-services__item">
+								<div class="popular-questions-services__img">
+									<img src="img/svg/other-services-01.svg" draggable="false" alt="">
+								</div>
+
+								<div class="popular-questions-services__info">
+									<div class="popular-questions-services__left">
+										<h5>Прибирання шафок</h5>
+										<span>від 100 грн./шт</span>
+									</div>
+
+									<a href="#!" class="add-more">Додати</a>
+								</div>
+							</div>
+						</div>
+					</div>
+				</div>
+			</div>
+
+			<div class="all-services">
+				<div class="all-services__container">
+					<div class="all-services__blocks">
+						<div class="all-services__top">
+							<h2>Всі послуги</h2>
+						</div>
+
+						<div class="other-services__faq">
+							<div class="popular-questions">
+								<div class="popular-questions__item">
+									<button class="popular-questions__header">
+										<img src="img/svg/arrow-black.svg" class="popular-questions__icon" draggable="false" alt="">
+
+										<span>Кухня</span>
+
+									</button>
+
+									<div class="popular-questions-services__wrapper">
+										<div class="popular-questions-services__list">
+											<div class="popular-questions-services__item">
+												<div class="popular-questions-services__img">
+													<img src="img/svg/other-services-01.svg" draggable="false" alt="">
+												</div>
+
+												<div class="popular-questions-services__info">
+													<div class="popular-questions-services__left">
+														<h5>Прибирання шафок</h5>
+														<span>від 100 грн./шт</span>
+													</div>
+
+													<a href="#!" class="add-more">Додати</a>
+												</div>
+											</div>
+
+											<div class="popular-questions-services__item">
+												<div class="popular-questions-services__img">
+													<img src="img/svg/other-services-01.svg" draggable="false" alt="">
+												</div>
+
+												<div class="popular-questions-services__info">
+													<div class="popular-questions-services__left">
+														<h5>Прибирання шафок</h5>
+														<span>від 100 грн./шт</span>
+													</div>
+
+													<a href="#!" class="add-more">Додати</a>
+												</div>
+											</div>
+										</div>
+									</div>
+								</div>
+
+								<div class="popular-questions__item">
+									<button class="popular-questions__header">
+										<img src="img/svg/arrow-black.svg" class="popular-questions__icon" draggable="false" alt="">
+										<span>Ванна</span>
+
+									</button>
+									<div class="popular-questions__content">
+										<p>
+											We set the standard for excellence by educating and training our
+											cleaners
+											to meet our high-quality benchmarks.
+										</p>
+									</div>
+								</div>
+
+								<div class="popular-questions__item">
+									<button class="popular-questions__header">
+										<img src="img/svg/arrow-black.svg" class="popular-questions__icon" draggable="false" alt="">
+										<span>Кімнати</span>
+									</button>
+
+									<div class="popular-questions__content">
+										<p>
+											Так, ви можете додати будь-які додаткові послуги під час оформлення
+											або
+											узгодити це з менеджером.
+										</p>
+									</div>
+								</div>
+
+								<div class="popular-questions__item">
+									<button class="popular-questions__header">
+										<img src="img/svg/arrow-black.svg" class="popular-questions__icon" draggable="false" alt="">
+										<span>Миття вікон</span>
+
+									</button>
+
+									<div class="popular-questions__content">
+										<p>
+											Так, ви можете додати будь-які додаткові послуги під час оформлення
+											або
+											узгодити це з менеджером.
+										</p>
+									</div>
+								</div>
+
+								<div class="popular-questions__item">
+									<button class="popular-questions__header">
+										<img src="img/svg/arrow-black.svg" class="popular-questions__icon" draggable="false" alt="">
+										<span>Хімчистка</span>
+
+									</button>
+
+									<div class="popular-questions__content">
+										<p>
+											Так, ви можете додати будь-які додаткові послуги під час оформлення
+											або
+											узгодити це з менеджером.
+										</p>
+									</div>
+								</div>
+
+								<div class="popular-questions__item">
+									<button class="popular-questions__header">
+										<img src="img/svg/arrow-black.svg" class="popular-questions__icon" draggable="false" alt="">
+										<span>Хімчистка диванів</span>
+
+									</button>
+
+									<div class="popular-questions__content">
+										<p>
+											Так, ви можете додати будь-які додаткові послуги під час оформлення
+											або
+											узгодити це з менеджером.
+										</p>
+									</div>
+								</div>
+							</div>
+						</div>
+					</div>
+				</div>
+
+			</div>
+
+			<a href="#!" class="order-page-btn next-btn">
+				<span>Далі</span>
+
+				<img src="img/main/arrow-line.webp" alt="">
+			</a>
+		</div>
+
+		<footer class="footer">
+			<div class="footer__container">
+				<div class="footer__blocks">
+					<div class="footer-details">
+						<div class="footer-details__blocks">
+							<div class="footer-details__left">
+								<a href="#!" class="logo" aria-label="Logo">
+									<img src="img/svg/white-logo.svg" draggable="false" alt="Logo">
+								</a>
+
+								<nav class="footer-menu">
+									<ul class="footer-menu__list">
+										<li><a href="#!" aria-label="Головна">Головна</a></li>
+										<li><a href="#!" aria-label="Про нас">Про нас</a></li>
+										<li><a href="#!" aria-label="Послуги">Послуги</a></li>
+										<li><a href="#!" aria-label="Ціни">Ціни</a></li>
+										<li><a href="#!" aria-label="Відгуки">Відгуки</a></li>
+										<li><a href="#!" aria-label="Наша команда">Наша команда</a></li>
+										<li><a href="#!" aria-label="Популярні питання">Популярні питання</a></li>
+									</ul>
+								</nav>
+							</div>
+
+							<div class="footer-details__right">
+								<div class="schedule">
+									<h3>Графік роботи:</h3>
+
+									<div class="schedule__list">
+										<div class="schedule__item">
+											<img src="img/svg/calendar.svg" draggable="false" alt="">
+											<p>понеділок-субота</p>
+										</div>
+
+										<div class="schedule__item">
+											<img src="img/svg/clock.svg" draggable="false" alt="">
+											<p>09:00-20:00</p>
+										</div>
+
+										<span>неділя - вихідний</span>
+									</div>
+								</div>
+
+								<div class="footer-details__info">
+									<div class="social">
+										<a href="#!" aria-label="instagram">
+
+											<img src="img/main/instagram.webp" draggable="false" alt="">
+										</a>
+
+										<a href="#!" aria-label="telegram">
+
+											<img src="img/main/telegram.webp" draggable="false" alt="">
+
+										</a>
+
+										<a href="#!" aria-label="facebook">
+
+											<img src="img/main/facebook.webp" draggable="false" alt="">
+										</a>
+									</div>
+
+									<div class="social-link">
+										<a href="malto:beezhu@ukr.net" aria-label="beezhu@ukr.net">beezhu@ukr.net</a>
+										<a href="tel:+380673080 808" aria-label="+38 (067) 3080 808">+38 (067) 3080
+											808</a>
+										<p>вул. Гніздовського 2, Львів</p>
+									</div>
+								</div>
+							</div>
+						</div>
+					</div>
+
+					<div class="footer-below">
+						<div class="footer-below__left">
+							<a href="#!" aria-label="Публічна Оферта">Публічна Оферта</a>
+							<a href="#!" aria-label="Політика конфіденційності">Політика конфіденційності</a>
+							<a href="#!" aria-label="Правила та умови користування">Правила та умови користування</a>
+						</div>
+
+						<div class="footer-below__cards">
+							<a href="#!" class="footer-below__card">
+								<img src="img/svg/ApplePay.svg" draggable="false" alt="">
+							</a>
+
+							<a href="#!" class="footer-below__card">
+								<img src="img/svg/Mastercard.svg" draggable="false" alt="">
+							</a>
+
+							<a href="#!" class="footer-below__card">
+								<img src="img/svg/visa-logo.svg" draggable="false" alt="">
+							</a>
+						</div>
+					</div>
+				</div>
+			</div>
+		</footer>
+	</div>
+
+	<script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js?_v=20260112114901"></script>
+	<script src="https://unpkg.com/imagesloaded@5/imagesloaded.pkgd.min.js?_v=20260112114901"></script>
+	<script src="https://unpkg.com/masonry-layout@4/dist/masonry.pkgd.min.js?_v=20260112114901"></script>
+	<script src="js/app.min.js?_v=20260112114901"></script>
+</body>
+
+</html>

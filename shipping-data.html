@@ -1,0 +1,363 @@
+<!DOCTYPE html>
+<html lang="uk">
+
+<head>
+	<meta charset="UTF-8">
+	<meta name="format-detection" content="telephone=no">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<link rel="preconnect" href="https://fonts.googleapis.com">
+	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+	<link href="https://fonts.googleapis.com/css2?family=Golos+Text:wght@400;500;600;700&
+family=Inter:wght@400;500;600;700&
+display=swap&_v=20260112114901" rel="stylesheet">
+	<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css?_v=20260112114901">
+	<link rel="stylesheet" href="./css/style.min.css?_v=20260112114901">
+	<title>Order Summary | Beeжy</title>
+</head>
+
+<body class="order-page">
+	<div class="wrapper">
+		<header class="header">
+			<div class="container2">
+				<div class="header__blocks">
+					<div class="header__left">
+						<a href="./index.html" class="logo" aria-label="Logo">
+							<img src="img/svg/Logo.svg" draggable="false" alt="Logo">
+						</a>
+
+						<div class="mode-switch hide-modile">
+							<a href="./index.html" class="mode-switch__btn active">Для дому</a>
+							<a href="./bussines.html" class="mode-switch__btn">Для бізнесу</a>
+						</div>
+					</div>
+
+					<div class="header__info mobile-menu">
+						<button class="mobile-menu__close" aria-label="Закрити меню">
+							<span></span>
+							<span></span>
+						</button>
+
+						<nav class="menu">
+							<ul class="menu__list">
+								<li>
+									<a href="#about" aria-label="Про нас">Про нас</a>
+								</li>
+
+								<li>
+									<a href="#services" aria-label="Послуги">Послуги</a>
+								</li>
+
+								<li>
+									<a href="./pricing-page.html" aria-label="Ціни">Ціни</a>
+								</li>
+
+								<li>
+									<a href="#reviews" aria-label="Відгуки">Відгуки</a>
+								</li>
+							</ul>
+						</nav>
+
+						<button class="order-btn" aria-label="Замовити">Замовити</button>
+
+						<div class="mode-switch show-modile">
+							<a href="./index.html" class="mode-switch__btn active">Для дому</a>
+							<a href="./bussines.html" class="mode-switch__btn">Для бізнесу</a>
+						</div>
+
+						<div class="languages">
+							<button class="languages__current">
+								<img src="img/main/ua.webp" draggable="false" alt="lanuguage">
+
+								<span>Українська</span>
+							</button>
+
+
+							<ul class="languages__list">
+								<li class="languages__item">
+									<a href="#">
+										<img src="img/main/pl.webp" alt="Polska">
+										<span>Polska</span>
+									</a>
+								</li>
+							</ul>
+						</div>
+					</div>
+
+
+					<button class="burger" aria-label="Відкрити меню">
+						<span></span>
+						<span></span>
+						<span></span>
+					</button>
+				</div>
+			</div>
+		</header>
+
+		<div class="wrapper-container">
+			<section class="shipping-data">
+				<div class="shipping-data__container">
+					<div class="shipping-data__blocks">
+						<h1>Ваші дані</h1>
+
+						<form action="#" method="post">
+							<div class="shipping-data__form form-data">
+								<div class="form-data__block">
+									<h2>Адреса</h2>
+									<div class="form-data__wrap">
+										<div class="form-data__grid grid-1">
+											<div class="form-data__size-more">
+												<div class="cooperate__field">
+													<label>вулиця</label>
+													<input type="text" required>
+												</div>
+											</div>
+
+											<div class="cooperate__field">
+												<label>будинок</label>
+												<input type="text" required>
+											</div>
+
+											<div class="cooperate__field">
+												<label>квартира</label>
+												<input type="text" required>
+											</div>
+										</div>
+
+										<div class="form-data__grid grid-2">
+
+											<div class="cooperate__field">
+												<label>корпус</label>
+												<input type="text">
+											</div>
+
+											<div class="cooperate__field">
+												<label>під’їзд</label>
+												<input type="text">
+											</div>
+
+											<div class="cooperate__field">
+												<label>поверх</label>
+												<input type="text">
+											</div>
+
+											<div class="cooperate__field">
+												<label>код домофону</label>
+												<input type="text">
+											</div>
+										</div>
+									</div>
+								</div>
+
+								<div class="form-data__block">
+									<h2>Контактні дані</h2>
+
+									<div class="form-data__grid">
+										<div class="cooperate__field">
+											<label>Як до вас звертатися?</label>
+											<input type="text" required>
+										</div>
+
+										<div class="cooperate__field phone-field">
+											<label>Контактний телефон</label>
+
+											<div class="phone">
+												<button type="button" class="phone__country">
+													<span class="phone__code">UA</span>
+													<span class="phone__arrow">
+														<img src="img/svg/arrow-grey.svg" alt="">
+													</span>
+												</button>
+
+												<input type="tel" class="phone__input" placeholder="+38 (0xx) xxx-xxxx" required>
+
+												<!-- dropdown -->
+												<ul class="phone__list">
+													<li data-code="UA" data-placeholder="+38 (0xx) xxx-xxxx">UA</li>
+													<li data-code="PL" data-placeholder="+48 xxx xxx xxx">PL</li>
+												</ul>
+											</div>
+										</div>
+
+										<div class="cooperate__field">
+											<label>Електронна пошта</label>
+											<input type="email" placeholder="you@company.com" required>
+										</div>
+									</div>
+
+
+									<!-- <div class="pets">
+                                        <label class="pets__title">
+                                            Чи маєте домашніх улюбленців?
+                                        </label>
+
+                                        <div class="pets__list">
+                                            <label class="custom-checkbox">
+                                                <input type="checkbox" name="pets[]" value="none">
+                                                <span class="checkbox-box"></span>
+                                                <span class="checkbox-label">Не маю</span>
+                                            </label>
+
+                                            <label class="custom-checkbox">
+                                                <input type="checkbox" name="pets[]" value="dog">
+                                                <span class="checkbox-box"></span>
+                                                <span class="checkbox-label">Песик</span>
+                                            </label>
+
+                                            <label class="custom-checkbox">
+                                                <input type="checkbox" name="pets[]" value="cat">
+                                                <span class="checkbox-box"></span>
+                                                <span class="checkbox-label">Котик</span>
+                                            </label>
+
+                                            <label class="custom-checkbox custom-checkbox--other">
+                                                <input type="checkbox" name="pets[]" value="other" id="pets-other">
+                                                <span class="checkbox-box"></span>
+                                                <span class="checkbox-label">Інші</span>
+                                                <div class="pets__other">
+                                                    <input type="text" name="pets_other" placeholder="Вкажіть">
+                                                </div>
+                                            </label>
+                                        </div>
+                                    </div> -->
+
+									<div class="cooperate__field cooperate__field--full">
+										<label>нотатки телефон</label>
+										<textarea placeholder="Додайте будь-яку інформацію, яку нам важливо знати..."></textarea>
+									</div>
+
+								</div>
+							</div>
+
+							<div class="form-data__addition">
+								<div class="form-data__checks">
+									<label class="custom-checkbox">
+										<input type="checkbox" required>
+										<span class="checkbox-box"></span>
+										<span class="checkbox-label">Погоджуюся з <a href="#">договором публічної
+												оферти</a>
+											та з <a href="#">політикою конфіденційності</a></span>
+									</label>
+
+									<label class="custom-checkbox">
+										<input type="checkbox" required>
+										<span class="checkbox-box"></span>
+										<span class="checkbox-label">Я даю згоду на обробку моїх персональних даних в
+											маркетингових цілях адміністратором</span>
+									</label>
+								</div>
+
+								<button type="submit" class="form-data__submit pricing__active">
+									Замовити
+								</button>
+							</div>
+						</form>
+					</div>
+				</div>
+			</section>
+		</div>
+
+		<footer class="footer">
+			<div class="footer__container">
+				<div class="footer__blocks">
+					<div class="footer-details">
+						<div class="footer-details__blocks">
+							<div class="footer-details__left">
+								<a href="#!" class="logo" aria-label="Logo">
+									<img src="img/svg/white-logo.svg" draggable="false" alt="Logo">
+								</a>
+
+								<nav class="footer-menu">
+									<ul class="footer-menu__list">
+										<li><a href="#!" aria-label="Головна">Головна</a></li>
+										<li><a href="#!" aria-label="Про нас">Про нас</a></li>
+										<li><a href="#!" aria-label="Послуги">Послуги</a></li>
+										<li><a href="#!" aria-label="Ціни">Ціни</a></li>
+										<li><a href="#!" aria-label="Відгуки">Відгуки</a></li>
+										<li><a href="#!" aria-label="Наша команда">Наша команда</a></li>
+										<li><a href="#!" aria-label="Популярні питання">Популярні питання</a></li>
+									</ul>
+								</nav>
+							</div>
+
+							<div class="footer-details__right">
+								<div class="schedule">
+									<h3>Графік роботи:</h3>
+
+									<div class="schedule__list">
+										<div class="schedule__item">
+											<img src="img/svg/calendar.svg" draggable="false" alt="">
+											<p>понеділок-субота</p>
+										</div>
+
+										<div class="schedule__item">
+											<img src="img/svg/clock.svg" draggable="false" alt="">
+											<p>09:00-20:00</p>
+										</div>
+
+										<span>неділя - вихідний</span>
+									</div>
+								</div>
+
+								<div class="footer-details__info">
+									<div class="social">
+										<a href="#!" aria-label="instagram">
+
+											<img src="img/main/instagram.webp" draggable="false" alt="">
+										</a>
+
+										<a href="#!" aria-label="telegram">
+
+											<img src="img/main/telegram.webp" draggable="false" alt="">
+
+										</a>
+
+										<a href="#!" aria-label="facebook">
+
+											<img src="img/main/facebook.webp" draggable="false" alt="">
+										</a>
+									</div>
+
+									<div class="social-link">
+										<a href="malto:beezhu@ukr.net" aria-label="beezhu@ukr.net">beezhu@ukr.net</a>
+										<a href="tel:+380673080 808" aria-label="+38 (067) 3080 808">+38 (067) 3080
+											808</a>
+										<p>вул. Гніздовського 2, Львів</p>
+									</div>
+								</div>
+							</div>
+						</div>
+					</div>
+
+					<div class="footer-below">
+						<div class="footer-below__left">
+							<a href="#!" aria-label="Публічна Оферта">Публічна Оферта</a>
+							<a href="#!" aria-label="Політика конфіденційності">Політика конфіденційності</a>
+							<a href="#!" aria-label="Правила та умови користування">Правила та умови користування</a>
+						</div>
+
+						<div class="footer-below__cards">
+							<a href="#!" class="footer-below__card">
+								<img src="img/svg/ApplePay.svg" draggable="false" alt="">
+							</a>
+
+							<a href="#!" class="footer-below__card">
+								<img src="img/svg/Mastercard.svg" draggable="false" alt="">
+							</a>
+
+							<a href="#!" class="footer-below__card">
+								<img src="img/svg/visa-logo.svg" draggable="false" alt="">
+							</a>
+						</div>
+					</div>
+				</div>
+			</div>
+		</footer>
+	</div>
+
+	<script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js?_v=20260112114901"></script>
+	<script src="https://unpkg.com/imagesloaded@5/imagesloaded.pkgd.min.js?_v=20260112114901"></script>
+	<script src="https://unpkg.com/masonry-layout@4/dist/masonry.pkgd.min.js?_v=20260112114901"></script>
+	<script src="js/app.min.js?_v=20260112114901"></script>
+</body>
+
+</html>
